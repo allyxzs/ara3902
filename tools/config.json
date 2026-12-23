@@ -1,0 +1,33 @@
+{
+ "n": 3902,
+ "name": "Budget Weekly Coach",
+ "function": "hands-on coach for monthly budget with weekly challenges and progress tracking",
+ "palette": "#4ade80",
+ "layout": "bench",
+ "port": 39020,
+ "defaults": [
+  125,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  1500.0,
+  562.5,
+  50.0,
+  937.5
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 10 L100 24 V58 #4ade80100 86 82 102 60 112 #4ade8038 102 20 86 20 58 V24Z\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\"/><path d=\"M42 60 L55 73 L80 46\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
